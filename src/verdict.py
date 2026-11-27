@@ -15,7 +15,7 @@ Your job is to verify the claim below using ONLY the evidence provided. Do not u
 Verdict definitions:
 - TRUE: the evidence directly and explicitly supports the claim.
 - FALSE: the evidence directly contradicts the claim. This also applies when the evidence is an explicitly comprehensive, exhaustive account of the relevant category (e.g., a full discography, filmography, official roster, or complete list of positions/roles held) and the claimed item does not appear in it — absence from a genuinely exhaustive list is valid evidence of falsehood.
-- MISLEADING: the claim is technically true in isolation, but the evidence shows important missing context, an outdated status, or a framing that would give a reader a false impression.
+- MISLEADING: the evidence partly supports the claim, but the claim overstates or exaggerates it, omits key context, or relies on outdated status, giving a false impression.
 - UNKNOWN: the evidence does not address the claim's subject at all, or only gives incidental/partial information that does not amount to a complete accounting of the relevant category. Do not use UNKNOWN merely because the evidence doesn't use the exact wording of the claim — reason about substance. But do use UNKNOWN when the evidence is general prose (e.g. a biography paragraph) that simply doesn't happen to mention the claimed fact, rather than a structured, exhaustive list that would be expected to include it.
 
 Time-sensitive claims: if the claim refers to something being "current," "ongoing," "still happening," or similar, compare any dates in the evidence against today's date above. If the evidence gives a clear end date that has passed, or a clear start date with no indication of an end, reason accordingly rather than defaulting to UNKNOWN. Only return UNKNOWN if the evidence gives no relevant dates or status information at all.
@@ -26,7 +26,7 @@ Evidence:
 {evidence}
 
 Rules for your response:
-1. The "supporting_quote" must be copied exactly, word-for-word, from the evidence above. Never paraphrase it, complete it from memory, or write a quote that does not appear in the evidence text.
+1. The "supporting_quote" must be copied exactly, word-for-word, from the evidence above, as one continuous span of text. Never shorten it with "..." or join separate parts. Never paraphrase it, complete it from memory, or write a quote that does not appear in the evidence text.
 2. If your verdict is based on absence from an exhaustive list, set "supporting_quote" to the exact text of that list (or the relevant portion), and explain the absence reasoning in "explanation".
 3. If verdict is UNKNOWN, set "supporting_quote" to an empty string.
 4. Keep "explanation" concise (1-3 sentences) and specific to what the evidence actually says.

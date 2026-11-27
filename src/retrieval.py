@@ -13,8 +13,8 @@ def get_embedding_model():
 
 def chunk_text(text, min_chunk_size=100, max_chunk_size=800):
     """
-    Splits text into paragraphs (Wikipedia articles use double newlines between paragraphs).
-    Very short paragraphs get merged with the next one; very long paragraphs get
+    Splits text into paragraphs.
+    Very short paragraphs get merged with the next one if it is below max; very long paragraphs get
     split further using a simple fallback.
     """
     raw_paragraphs = [p.strip() for p in text.split("\n") if p.strip()]
